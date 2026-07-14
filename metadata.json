@@ -1,0 +1,6 @@
+{
+  "name": "Mohamed Maher Portfolio",
+  "description": "Premium interactive portfolio website for Mohamed Maher, AI and Machine Learning Engineer, specializing in RAG, Multi-Agent Systems, and MLOps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
